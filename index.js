@@ -63,7 +63,7 @@ client.on('messageCreate', (message) => {
       selfDeaf: false,
     });
 
-    message.reply(`Aqui me quedo en ${channel.name}`);
+    message.reply(`Hola amikos`);
   }
 
   // Comando para SALIR del canal
