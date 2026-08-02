@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno / secretos (AQUI va tu token)
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+
+# Sistema operativo
+Thumbs.db
+.DS_Store

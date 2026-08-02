@@ -1,0 +1,64 @@
+========================================
+  BOTCITO - Bot de presencia en voz
+========================================
+
+QUE HACE:
+  El bot entra a un canal de voz y se queda ahi haciendo
+  presencia (sin reproducir nada) hasta que le digas que salga.
+
+--------------------------------------------------
+PASO 1 - Instalar Node.js (si no lo tienes)
+--------------------------------------------------
+  Descargalo de: https://nodejs.org  (version LTS)
+
+--------------------------------------------------
+PASO 2 - Poner tu token
+--------------------------------------------------
+  Abre el archivo  index.js  y en la linea:
+
+      const TOKEN = 'PEGA_AQUI_TU_TOKEN';
+
+  reemplaza  PEGA_AQUI_TU_TOKEN  por el token de tu bot.
+  (Lo sacas de: https://discord.com/developers/applications
+   > tu app > Bot > Reset Token / Copy)
+
+--------------------------------------------------
+PASO 3 - Activar los "Intents" en el portal de Discord
+--------------------------------------------------
+  En https://discord.com/developers/applications > tu app > Bot,
+  activa:  MESSAGE CONTENT INTENT  (para leer !join y !leave)
+
+--------------------------------------------------
+PASO 4 - Instalar las librerias
+--------------------------------------------------
+  Abre una terminal DENTRO de la carpeta botcito y ejecuta:
+
+      npm install
+
+--------------------------------------------------
+PASO 5 - Encender el bot
+--------------------------------------------------
+      npm start
+
+  Deberia decir:  "Bot conectado como ..."
+
+--------------------------------------------------
+COMO USARLO EN DISCORD
+--------------------------------------------------
+  1. Metete tu a un canal de voz.
+  2. Escribe en el chat:  !join   -> el bot entra contigo.
+  3. Escribe:             !leave  -> el bot se sale.
+
+  * El bot necesita permisos "Conectar" y "Hablar" en el canal.
+
+--------------------------------------------------
+OPCIONAL: que se una solo a un canal fijo
+--------------------------------------------------
+  En index.js pon el ID del canal de voz en:
+
+      const CANAL_FIJO_ID = '';
+
+  (Para ver el ID: activa Modo Desarrollador en Discord,
+   clic derecho al canal de voz > Copiar ID de canal)
+
+========================================
